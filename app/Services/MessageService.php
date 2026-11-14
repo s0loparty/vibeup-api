@@ -89,6 +89,7 @@ class MessageService
 					});
 			})
 			->orderBy('id', 'desc')
+			->with('sender.media')
 			->limit($limitOld)
 			->get()
 			->reverse(); // Разворачиваем в хронологический порядок

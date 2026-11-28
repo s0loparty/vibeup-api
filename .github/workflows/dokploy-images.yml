@@ -2,8 +2,7 @@ name: Publish Dokploy images
 
 on:
   push:
-    branches:
-      - '**'
+    branches: ['deploy/dokploy']
 
 permissions:
   contents: read
